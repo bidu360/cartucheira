@@ -121,6 +121,7 @@ overflow:hidden;
 .rosa{background:#ff8ac7;}
 .azul{background:#6fb1ce;}
 .laranja{background:#ff9800;}
+.amarelo{background:#ffd54f;color:#111;}
 
 .playing{
 background:#00c853 !important;
@@ -211,6 +212,7 @@ line-height:24px;
 <div class="tab active" onclick="openTab('principal',this)">INÍCIO</div>
 <div class="tab" onclick="openTab('efeitos',this)">EFEITOS</div>
 <div class="tab" onclick="openTab('trilhas',this)">TRILHAS</div>
+<div class="tab" onclick="openTab('trilha2',this)">TRILHAS 2</div>
 
 </div>
 
@@ -299,6 +301,36 @@ Cartucheira desenvolvida por Moza para uso próprio em produção e operação d
 
 </div>
 
+<!-- TRILHAS 2 -->
+<div id="trilha2" class="page">
+<div class="grid">
+<button class="amarelo" onclick="play(this,'01 rock main')">01 rock main<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'02 Dance loop')">02 Dance loop<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'03 Energetic')">03 Energetic<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'04 Hip Hop')">04 Hip Hop<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'05 Go Go Dance')">05 Go Go Dance<div class="progress"></div></button>
+
+<button class="amarelo" onclick="play(this,'06 kornev music')">06 kornev music<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'07 Main')">07 Main<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'08 Dance Tune')">08 Dance Tune<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'09 Main Track')">09 Main Track<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'10 Trance Expedition')">10 Trance Expedition<div class="progress"></div></button>
+
+<button class="amarelo" onclick="play(this,'11 Ultra Modern')">11 Ultra Modern<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'12 Upbeat')">12 Upbeat<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'13 watermello')">13 watermello<div class="progress"></div></button>
+<button class="amarelo" onclick="play(this,'14  late night')">14 late night<div class="progress"></div></button>
+<button class="amarelo">TRILHA 15</button>
+
+<button class="amarelo">TRILHA 16</button>
+<button class="amarelo">TRILHA 17</button>
+<button class="amarelo">TRILHA 18</button>
+<button class="amarelo">TRILHA 19</button>
+<button class="amarelo">TRILHA 20</button>
+
+</div>
+</div>
+
 <script>
 
 var audios = {}
@@ -344,6 +376,7 @@ var lista=[
 "NEW 01","NEW 02","NEW 03","VEREJO 01","VEREJO 02","VEREJO 03","VEREJO 04","VEREJO 05",
 "ROCK 1","ROCK 2",
 "GROOVE 1","GROOVE 2","GROOVE 3",
+"01 rock main","02 Dance loop","03 Energetic","04 Hip Hop","05 Go Go Dance","06 kornev music","07 Main","08 Dance Tune","09 Main Track","10 Trance Expedition","11 Ultra Modern","12 Upbeat","13 watermello","14  late night",
 "gemido","palmas","assovio","buzina","metralhadora",
 "audiobobo","beijo","risada1","risada2","risada3"
 
